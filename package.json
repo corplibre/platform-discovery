@@ -2,6 +2,7 @@
   "name": "platform-discovery",
   "version": "0.1.0",
   "private": true,
+  "packageManager": "pnpm@11.28.8",
   "type": "module",
   "license": "MIT",
   "scripts": { "test": "node --test test/*.test.ts", "deploy": "wrangler deploy" },
