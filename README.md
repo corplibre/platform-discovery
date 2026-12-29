@@ -13,7 +13,7 @@ know the identity provider and this endpoint, not the tenants' service addresses
 Configuration (Worker variables or secrets): `OIDC_ISSUER`, `TENANTS` (see `src/index.ts`).
 Mail clients can also use the standard JMAP bootstrap: `https://<mail domain>/.well-known/jmap` (RFC 8620 §2.2).
 
-    npm test      # unit tests
-    npx wrangler deploy
+    pnpm test      # unit tests
+    pnpm exec wrangler deploy
 
 MIT license.
